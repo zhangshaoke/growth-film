@@ -1,0 +1,29 @@
+{
+  "name": "growth-film-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.ts",
+    "preview": "node scripts/preview.ts",
+    "fixtures": "node fixtures/generate.ts",
+    "typecheck": "tsc",
+    "test": "node --test test/*.test.ts",
+    "check": "node scripts/check.ts",
+    "bench": "node scripts/bench.ts"
+  },
+  "packageManager": "pnpm@10.33.2",
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "title": "竖图版式",
+  "fps": 30,
+  "formats": {
+    "landscape": {
+      "width": 1920,
+      "height": 1080
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "media_root": "media",
+  "music": [
+    {
+      "id": "m1",
+      "src": "music/a.m4a",
+      "gain_db": -6,
+      "fade_in_s": 1,
+      "fade_out_s": 3
+    },
+    {
+      "id": "m2",
+      "src": "music/b.m4a",
+      "gain_db": -6,
+      "fade_in_s": 1,
+      "fade_out_s": 3
+    }
+  ],
+  "chapters": [
+    {
+      "id": "tall",
+      "title": "竖图",
+      "music": "m1",
+      "shots": [
+        {
+          "type": "grid",
+          "srcs": [
+            {
+              "src": "proxies/t1.jpg",
+              "focus": [
+                0.45,
+                0.35
+              ]
+            },
+            {
+              "src": "proxies/t2.jpg",
+              "focus": [
+                0.6,
+                0.4
+              ]
+            }
+          ],
+          "cols": 2,
+          "dur_s": 5,
+          "stagger_s": 0.6,
+          "portrait_as": "sequence",
+          "caption": "两张竖图并排",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "grid",
+          "srcs": [
+            {
+              "src": "proxies/t1.jpg",
+              "focus": [
+                0.45,
+                0.35
+              ]
+            },
+            {
+              "src": "clips/short.mp4",
+              "poster": "proxies/v1.jpg",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            },
+            {
+              "src": "proxies/v2.jpg",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "cols": 3,
+          "dur_s": 6,
+          "stagger_s": 0.8,
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "still",
+          "src": "proxies/t2.jpg",
+          "focus": [
+            0.6,
+            0.4
+          ],
+          "dur_s": 6,
+          "layout": "side-left",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ],
+          "age_label": "1 岁 2 个月",
+          "lines": [
+            "这是一段较长的示例文字，用来检查自动换行，以及标点会不会落在行首？",
+            "这是一行短文字。",
+            "这是另一段示例文字，长度中等，用来检查段落间距。"
+          ]
+        },
+        {
+          "type": "clip",
+          "src": "clips/voice.mp4",
+          "in_s": 0.5,
+          "dur_s": 5,
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "layout": "side-right",
+          "audio": true,
+          "duck_music_db": -12,
+          "lines": [
+            "一行示例文字"
+          ],
+          "caption": "“字幕”",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "grid",
+          "srcs": [
+            {
+              "src": "proxies/t3.jpg",
+              "focus": [
+                0.16,
+                0.35
+              ]
+            },
+            {
+              "src": "proxies/t2.jpg",
+              "focus": [
+                0.6,
+                0.4
+              ]
+            },
+            {
+              "src": "proxies/t4.jpg",
+              "focus": [
+                0.84,
+                0.35
+              ]
+            }
+          ],
+          "cols": 3,
+          "dur_s": 6,
+          "portrait_as": "sequence",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "live",
+          "src": "clips/short.mp4",
+          "poster": "proxies/v1.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "dur_s": 4.5,
+          "layout": "side-left",
+          "lines": [
+            "示例文字，",
+            "这里是第二行。"
+          ],
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "grid",
+          "srcs": [
+            {
+              "src": "proxies/t1.jpg",
+              "focus": [
+                0.45,
+                0.35
+              ]
+            },
+            "proxies/far.jpg",
+            {
+              "src": "clips/live.mp4",
+              "poster": "proxies/poster.jpg"
+            },
+            {
+              "src": "proxies/v2.jpg",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            },
+            {
+              "src": "proxies/sq.jpg",
+              "focus": [
+                0.5,
+                0.4
+              ]
+            }
+          ],
+          "cols": 3,
+          "dur_s": 5,
+          "stagger_s": 0.3
+        },
+        {
+          "type": "still",
+          "src": "proxies/sq.jpg",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "dur_s": 5,
+          "layout": "side-right",
+          "lines": [
+            "方图也可以放在一边，",
+            "字还是有地方站。"
+          ]
+        }
+      ]
+    }
+  ]
+}

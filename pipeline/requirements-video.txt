@@ -1,0 +1,18 @@
+# Everything the video track needs, in its own environment so that `uv sync` of the stills track never removes it:
+#   uv venv --python 3.12 .venv-video && uv pip install -p .venv-video -r requirements-video.txt
+# Base packages, same as pyproject.toml
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pillow-heif==1.9.0
+scikit-learn==1.10.0
+pytest==9.2.0
+# Sound: YAMNet runtime and Whisper
+ai-edge-litert==2.5.0
+mlx-whisper==0.4.3
+mlx==0.33.0
+torch==2.16.0  # only `video_sound.py setup` uses it
+# Hold-back filter for the clip sheets (sensitive.py)
+transformers==5.27.1
+sentencepiece==0.2.3

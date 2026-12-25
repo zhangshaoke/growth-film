@@ -1,0 +1,13 @@
+# The sensitive-scene guess only, in its own environment so that `uv sync` of the stills track never removes it:
+#   uv venv --python 3.12 .venv-sensitive && uv pip install -p .venv-sensitive -r requirements-sensitive.txt
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+pillow-heif==1.9.0
+scikit-learn==1.10.0
+pytest==9.2.0
+# SigLIP 2
+torch==2.16.0
+transformers==5.27.1
+sentencepiece==0.2.3

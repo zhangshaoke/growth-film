@@ -1,0 +1,34 @@
+# dependencies and builds
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
+.remotion/
+
+# never commit family media or working data
+data/
+out/
+*.db
+*.db-wal
+*.db-shm
+*.jpg
+*.jpeg
+*.heic
+*.png
+*.mov
+*.mp4
+*.m4a
+*.mp3
+*.wav
+!**/fixtures/**
+.DS_Store
+.env
+
+# screenshots of synthetic fixtures only
+!docs/images/*.png
+
+.venv-*/
+.agents/
+.claude/

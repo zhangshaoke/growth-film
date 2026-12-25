@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "title": "占位短片",
+  "fps": 30,
+  "formats": {
+    "landscape": {
+      "width": 1920,
+      "height": 1080
+    },
+    "portrait": {
+      "width": 1080,
+      "height": 1920
+    }
+  },
+  "media_root": "media",
+  "music": [
+    {
+      "id": "m1",
+      "src": "music/a.m4a",
+      "gain_db": -6,
+      "fade_in_s": 1,
+      "fade_out_s": 3
+    },
+    {
+      "id": "m2",
+      "src": "music/b.m4a",
+      "gain_db": -6,
+      "fade_in_s": 1,
+      "fade_out_s": 3
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "第一章",
+      "subtitle": "0–1 岁",
+      "music": "m1",
+      "shots": [
+        {
+          "type": "title",
+          "text": "第一章",
+          "sub": "0–1 岁 · 副标题",
+          "dur_s": 4,
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "still",
+          "src": "proxies/far.jpg",
+          "dur_s": 4,
+          "focus": [
+            0.91,
+            0.3
+          ],
+          "move": "in",
+          "caption": "焦点在很靠右的地方",
+          "age_label": "3 个月",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "still",
+          "src": "proxies/tall.jpg",
+          "dur_s": 4,
+          "focus": [
+            0.4,
+            0.3
+          ],
+          "move": "out",
+          "caption": "竖着拍的照片，在横屏里完整显示",
+          "age_label": "6 个月"
+        },
+        {
+          "type": "live",
+          "src": "clips/live.mp4",
+          "poster": "proxies/poster.jpg",
+          "dur_s": 3.5,
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "audio": false
+        },
+        {
+          "type": "clip",
+          "src": "clips/tone.mp4",
+          "in_s": 0.5,
+          "dur_s": 6,
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "audio": true,
+          "audio_gain_db": 0,
+          "duck_music_db": -12,
+          "caption": "“示例字幕文字”",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "still",
+          "src": "proxies/pan.jpg",
+          "dur_s": 5,
+          "focus": [
+            0.3,
+            0.45
+          ],
+          "move": "left",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "burst",
+          "srcs": [
+            {
+              "src": "proxies/s1.jpg",
+              "focus": [
+                0.8,
+                0.4
+              ]
+            },
+            "proxies/s2.jpg",
+            {
+              "src": "proxies/s3.jpg",
+              "focus": [
+                0.8,
+                0.4
+              ]
+            },
+            "proxies/s4.jpg",
+            {
+              "src": "proxies/s5.jpg",
+              "focus": [
+                0.8,
+                0.4
+              ]
+            },
+            "proxies/s6.jpg"
+          ],
+          "each_s": 0.35,
+          "transition": "cut",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "text",
+          "lines": [
+            "这里是第一行示例文字，",
+            "这里是第二行示例文字，",
+            "这里是第三行示例文字。"
+          ],
+          "dur_s": 6,
+          "bg": "black"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": "第二章",
+      "subtitle": "1–2 岁",
+      "music": "m2",
+      "shots": [
+        {
+          "type": "title",
+          "text": "第二章",
+          "sub": "1–2 岁 · 副标题文字",
+          "dur_s": 3,
+          "transition": "fade"
+        },
+        {
+          "type": "still",
+          "src": "proxies/tall2.jpg",
+          "dur_s": 4,
+          "focus": [
+            0.6,
+            0.35
+          ],
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        },
+        {
+          "type": "grid",
+          "srcs": [
+            "proxies/s1.jpg",
+            {
+              "src": "proxies/s2.jpg",
+              "focus": [
+                0.2,
+                0.4
+              ]
+            },
+            "proxies/s3.jpg",
+            "proxies/s4.jpg",
+            "proxies/s5.jpg",
+            "proxies/s6.jpg",
+            "proxies/s7.jpg",
+            "proxies/s8.jpg"
+          ],
+          "cols": 4,
+          "dur_s": 5
+        },
+        {
+          "type": "clip",
+          "src": "clips/tall.mp4",
+          "in_s": 0,
+          "dur_s": 4,
+          "audio": false
+        },
+        {
+          "type": "face_lapse",
+          "each_s": 0.9,
+          "cuts": [
+            "landscape",
+            "portrait"
+          ],
+          "frames": [
+            {
+              "src": "proxies/face1.jpg",
+              "eyes": [
+                [
+                  0.29666632409433547,
+                  0.37107039654226104
+                ],
+                [
+                  0.4033336759056645,
+                  0.34892960345773893
+                ]
+              ],
+              "label": "1 个月"
+            },
+            {
+              "src": "proxies/face2.jpg",
+              "eyes": [
+                [
+                  0.3377221383995651,
+                  0.39343589198226814
+                ],
+                [
+                  0.4322778616004349,
+                  0.36656410801773187
+                ]
+              ],
+              "label": "2 个月"
+            },
+            {
+              "src": "proxies/face3.jpg",
+              "eyes": [
+                [
+                  0.3472583777299656,
+                  0.4082453657077718
+                ],
+                [
+                  0.4927416222700344,
+                  0.3917546342922281
+                ]
+              ],
+              "label": "3 个月"
+            },
+            {
+              "src": "proxies/face4.jpg",
+              "eyes": [
+                [
+                  0.39323925923216635,
+                  0.4274313644193668
+                ],
+                [
+                  0.5167607407678336,
+                  0.41256863558063317
+                ]
+              ],
+              "label": "4 个月"
+            },
+            {
+              "src": "proxies/face5.jpg",
+              "eyes": [
+                [
+                  0.3982444304956984,
+                  0.3620651198869882
+                ],
+                [
+                  0.5817555695043015,
+                  0.3579348801130118
+                ]
+              ],
+              "label": "5 个月"
+            },
+            {
+              "src": "proxies/face6.jpg",
+              "eyes": [
+                [
+                  0.4493504613129429,
+                  0.37697311033112835
+                ],
+                [
+                  0.6006495386870572,
+                  0.38302688966887166
+                ]
+              ],
+              "label": "6 个月"
+            },
+            {
+              "src": "proxies/face7.jpg",
+              "eyes": [
+                [
+                  0.45041926309959185,
+                  0.39258326425075
+                ],
+                [
+                  0.6695807369004083,
+                  0.4074167357492499
+                ]
+              ],
+              "label": "7 个月"
+            },
+            {
+              "src": "proxies/face8.jpg",
+              "eyes": [
+                [
+                  0.5066478968445821,
+                  0.4021958474982626
+                ],
+                [
+                  0.6833521031554178,
+                  0.4378041525017374
+                ]
+              ],
+              "label": "8 个月"
+            },
+            {
+              "src": "proxies/face9.jpg",
+              "eyes": [
+                [
+                  0.5045624412756138,
+                  0.3399479490870695
+                ],
+                [
+                  0.7554375587243862,
+                  0.3800520509129305
+                ]
+              ],
+              "label": "9 个月"
+            },
+            {
+              "src": "proxies/face10.jpg",
+              "eyes": [
+                [
+                  0.5657052445638658,
+                  0.34335915811110457
+                ],
+                [
+                  0.7642947554361342,
+                  0.41664084188889544
+                ]
+              ],
+              "label": "10 个月"
+            }
+          ]
+        },
+        {
+          "type": "still",
+          "src": "proxies/s9.jpg",
+          "dur_s": 3,
+          "move": "right",
+          "transition": "fade"
+        },
+        {
+          "type": "wall",
+          "srcs": [
+            "proxies/s1.jpg",
+            "proxies/s2.jpg",
+            "proxies/s3.jpg",
+            "proxies/s4.jpg",
+            "proxies/s5.jpg",
+            "proxies/s6.jpg",
+            "proxies/s7.jpg",
+            "proxies/s8.jpg",
+            "proxies/s9.jpg",
+            "proxies/s10.jpg",
+            "proxies/s11.jpg",
+            "proxies/s12.jpg"
+          ],
+          "dur_s": 8,
+          "end_text": "片尾示例文字",
+          "cuts": [
+            "landscape",
+            "portrait"
+          ]
+        }
+      ]
+    }
+  ]
+}
